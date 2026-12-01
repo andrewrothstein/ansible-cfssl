@@ -1,7 +1,7 @@
 #!/usr/bin/env sh
 set -e
-#!/usr/bin/env sh
-DIR=~/Downloads
+DIR=$(mktemp -d)
+trap 'rm -rf "$DIR"' EXIT
 MIRROR=https://github.com/cloudflare/cfssl/releases/download
 
 dl() {
@@ -14,8 +14,15 @@ dl() {
     local platform="${os}_${arch}"
     local file="${app}_${ver}_${platform}${dotexe}"
     local url=$MIRROR/v$ver/$file
-    printf "      # %s\n" $url
-    printf "      %s: sha256:%s\n" $platform $(grep $file $lchecksums | awk '{print $1}')
+    local sum
+    sum=$(awk -v f="$file" '$2 == f {print $1}' "$lchecksums")
+    if ! printf '%s' "$sum" | grep -Eq '^[0-9a-f]{64}$'
+    then
+        echo "bad or missing checksum for $url: '$sum'" >&2
+        exit 1
+    fi
+    printf "      # %s\n" "$url"
+    printf "      %s: sha256:%s\n" "$platform" "$sum"
 }
 
 dl_ver() {
@@ -23,13 +30,10 @@ dl_ver() {
     local checksums="cfssl_${ver}_checksums.txt"
     local url=$MIRROR/v$ver/$checksums
     local lchecksums=$DIR/$checksums
-    if [ ! -e $lchecksums ];
-    then
-        curl -sSLf -o $lchecksums $url
-    fi
+    curl -fsSL --proto '=https' --tlsv1.2 -o "$lchecksums" "$url"
 
-    printf "  # %s\n" $url
-    printf "  '%s':\n" $ver
+    printf "  # %s\n" "$url"
+    printf "  '%s':\n" "$ver"
 
     for app in cfssl-bundle cfssl-certinfo cfssl-newkey cfssl-scan cfssljson cfssl mkbundle multirootca
     do
@@ -43,4 +47,4 @@ dl_ver() {
     done
 }
 
-dl_ver ${1:-1.6.5}
+dl_ver ${1:-1.7.2}

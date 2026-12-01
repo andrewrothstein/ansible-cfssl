@@ -3,7 +3,7 @@
 cfssl_privilege_escalation: true
 cfssl_installer: download
 
-cfssl_ver: 1.6.5
+cfssl_ver: 1.7.2
 cfssl_arch_map:
   aarch64: arm64
   x86_64: amd64
@@ -591,3 +591,321 @@ cfssl_checksums:
       linux_s390x: sha256:ae8a2fb18766f2c22d62434a2a43938d95a7c49644b6a23692f0806c080f08f7
       # https://github.com/cloudflare/cfssl/releases/download/v1.6.5/multirootca_1.6.5_windows_amd64.exe
       windows_amd64: sha256:792b0848a0a6e904dac56039b6ebf2e67f359ebd114efa40f49b0a6c382377b1
+  # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl_1.7.0_checksums.txt
+  '1.7.0':
+    cfssl-bundle:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-bundle_1.7.0_darwin_amd64
+      darwin_amd64: sha256:85230f65510865f4bd943818731ab8a6b5b802d54e5d1194dfda11e378aa3a37
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-bundle_1.7.0_linux_amd64
+      linux_amd64: sha256:4bc36593920d1d954d88c2c716d0c95e41ec7374d3169a486f5a4c4688491e75
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-bundle_1.7.0_linux_arm64
+      linux_arm64: sha256:405ea4313823203d91eddc6c44670e7249bee56ff2fe149b7ce9b972f4112528
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-bundle_1.7.0_linux_armv6
+      linux_armv6: sha256:32c765afc5780eb3d18be3444e3e64fbd6297ea4fe16138484ad33c49633f9f7
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-bundle_1.7.0_linux_s390x
+      linux_s390x: sha256:63075e737802a054e3dcfe4a022e0d80fed0275eae09b73554f09e69893b39e6
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-bundle_1.7.0_windows_amd64.exe
+      windows_amd64: sha256:dfd6f3c3c80a84a4b793c83c802f008d8eca85050643a98673b2b8b86beae483
+    cfssl-certinfo:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-certinfo_1.7.0_darwin_amd64
+      darwin_amd64: sha256:3cd311841e6de3438b19f702af8e66139b498180fb867a3e02fc6ec16d1fd639
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-certinfo_1.7.0_linux_amd64
+      linux_amd64: sha256:d964b03e240316a1d9a58f0e0b9cf0c4cf29001de980d095447eb53590e28a05
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-certinfo_1.7.0_linux_arm64
+      linux_arm64: sha256:7d940db5f45be56fb033f175d4d6a4a256a876c50efc5784b1267936d491c3a3
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-certinfo_1.7.0_linux_armv6
+      linux_armv6: sha256:c9f6f7dc9c30e974f9b978a74a4a1bcc0460bdb173d786acd7a45b1db2f53de6
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-certinfo_1.7.0_linux_s390x
+      linux_s390x: sha256:57aa57ba5afbc4b33667520d04dccc5e26fa067a6d886f3a3426b73f73e54859
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-certinfo_1.7.0_windows_amd64.exe
+      windows_amd64: sha256:37f9f496fc88886bfa974c5287e59deb2b6648f9bdafcae451b0bcce172953ab
+    cfssl-newkey:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-newkey_1.7.0_darwin_amd64
+      darwin_amd64: sha256:d167b5fddf0bac9d0614bb2e6dc4a95ea867e3e8c31eb17c5815319934fd211e
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-newkey_1.7.0_linux_amd64
+      linux_amd64: sha256:b58156208bc31748858e7986c9358d38279b630ae3c8e8744f77fcc194d1b705
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-newkey_1.7.0_linux_arm64
+      linux_arm64: sha256:3046307e4ddc9192c89f4f7ff74552a72de553bfbbb417fd9f925171f59ec49a
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-newkey_1.7.0_linux_armv6
+      linux_armv6: sha256:1874a63df5ad09e11cad4deff1e7f6b082eb26a496704fdef898c7b9a19a8667
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-newkey_1.7.0_linux_s390x
+      linux_s390x: sha256:62b8968e8e8f78e9dbedcf79a1bbdffd3d838767b555562aa944d65d8939f194
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-newkey_1.7.0_windows_amd64.exe
+      windows_amd64: sha256:e7c2754bd6d1dc51e5d59314d02e60929d0555a5f4a91e58e36d827896963cd2
+    cfssl-scan:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-scan_1.7.0_darwin_amd64
+      darwin_amd64: sha256:bee89baa704cfaad7388af5967e114e57b8e164cffd073c24f4402549df86186
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-scan_1.7.0_linux_amd64
+      linux_amd64: sha256:0fc10670218d855cbd11a54c56d8333fdf2f9c9721798e084eac715978acba20
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-scan_1.7.0_linux_arm64
+      linux_arm64: sha256:75151780f0b20890e70af5638c087dd2c9ff6a9f1ae27557a3b7a19bb413a15c
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-scan_1.7.0_linux_armv6
+      linux_armv6: sha256:16b838cc71867df6a7b81e0f77f309c028785e28b2a7705053cfbb3bd5695d34
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-scan_1.7.0_linux_s390x
+      linux_s390x: sha256:9f527d71dc7dcd72b6ec3a8dddb6a5e31f5ed3fda2601bb9b3d09447477f721b
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl-scan_1.7.0_windows_amd64.exe
+      windows_amd64: sha256:7588028094405d382343a30df842f816573147a7b519beb77a1b658957aabc8a
+    cfssljson:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssljson_1.7.0_darwin_amd64
+      darwin_amd64: sha256:cf4891f482cdfcbb8521bc8c1d113cafc87f3468eb79ca293fe48887eb559c76
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssljson_1.7.0_linux_amd64
+      linux_amd64: sha256:c8a9e5c438b2f66802f538dd86ee15f901ce38556f90323dd52cb66796e10b93
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssljson_1.7.0_linux_arm64
+      linux_arm64: sha256:99125e55b8606629ef37d6a99ebe391e1292e1dfac794fd79eea5c96450298e2
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssljson_1.7.0_linux_armv6
+      linux_armv6: sha256:49e9d8e2cb551a812eb24a1873719627fffbb0aa9047b8ebfa5bc756e0a42b51
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssljson_1.7.0_linux_s390x
+      linux_s390x: sha256:b045a3ba43a3831f6cbf92fe3744c4feb284bb7f3231f608397cebade87110ea
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssljson_1.7.0_windows_amd64.exe
+      windows_amd64: sha256:2909fb1c1d8b7610efa84577b996ab9c3e341e891f49de90ab52dfda7b53e3d5
+    cfssl:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl_1.7.0_darwin_amd64
+      darwin_amd64: sha256:af30a9cf688431e1ebe5f5bb5df5a220b43808b19c8d0781e348d622ca2ea55e
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl_1.7.0_linux_amd64
+      linux_amd64: sha256:0f35f42860362c109da24acb16f87e1857f005dfc4b531693993e74433209424
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl_1.7.0_linux_arm64
+      linux_arm64: sha256:ff898d779d3b59c18013a82d30586778318e5dabad9b9955d6e99c4068aad119
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl_1.7.0_linux_armv6
+      linux_armv6: sha256:b2dce31feb75086f1eb502fd0a7f0035ab5d7d59dba15ad8854964363a5dfcd4
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl_1.7.0_linux_s390x
+      linux_s390x: sha256:7b790310b22e5653c1a82231fe51e093fea679cb0272011a563614edaaba2581
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/cfssl_1.7.0_windows_amd64.exe
+      windows_amd64: sha256:fba881d43ae97a46ecc376220dc49ec517c6557490f27b8ccc0d5afee9fea367
+    mkbundle:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/mkbundle_1.7.0_darwin_amd64
+      darwin_amd64: sha256:f83f82f4ef10c97c9113ded0e73c7db0d3161fc7971f5290815523fd3aaf11e9
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/mkbundle_1.7.0_linux_amd64
+      linux_amd64: sha256:916cdc1d93833713bacab857adfd8ec3f4018f5fc000c36953a4913b09845481
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/mkbundle_1.7.0_linux_arm64
+      linux_arm64: sha256:8e558ed265e5ba32e1c93ca796eca1ae6ef41e502826180afd03eca06d56c247
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/mkbundle_1.7.0_linux_armv6
+      linux_armv6: sha256:8c76e60f7d0297739a5ba2ef03d92d7a6291ea284b10ad402a66c74905269a41
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/mkbundle_1.7.0_linux_s390x
+      linux_s390x: sha256:480332de6a1499f1a3d24b9d0ad356feaf1025a144a6a7c3e73e1b92c62d9376
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/mkbundle_1.7.0_windows_amd64.exe
+      windows_amd64: sha256:6eb41afdbfbcee7abe81af415eda6036a8a5b8f607f27a0fbf715fc36b608f31
+    multirootca:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/multirootca_1.7.0_darwin_amd64
+      darwin_amd64: sha256:f2a09e19740ed9e2157c1e869947df80bca306c7f981e5da6556be6623cb5680
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/multirootca_1.7.0_linux_amd64
+      linux_amd64: sha256:d7cf5c7513ad57e9a9fddac4f3a9bd9a2d278261817e06c91faf10cfe5529bc2
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/multirootca_1.7.0_linux_arm64
+      linux_arm64: sha256:b90f491acc82b2766eefcd6c97e8ef74139a1eb591513522b1a06499a995c168
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/multirootca_1.7.0_linux_armv6
+      linux_armv6: sha256:9f0d0a34e5015220a7a057c48c4acd5d446518e910bf0adecaa23477f938b419
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/multirootca_1.7.0_linux_s390x
+      linux_s390x: sha256:1f51d615456996844bdb40083c7629578bfc1537275517638759fc4722d3f72b
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.0/multirootca_1.7.0_windows_amd64.exe
+      windows_amd64: sha256:ce6778a2b50dafab973814951c4b011437b7545d3d8fa0bfd0316832a4cca240
+  # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl_1.7.1_checksums.txt
+  '1.7.1':
+    cfssl-bundle:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-bundle_1.7.1_darwin_amd64
+      darwin_amd64: sha256:09746ecfdffb09e6f2d47ea55771148a76a313140459eb3274840ab6e95f6e77
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-bundle_1.7.1_linux_amd64
+      linux_amd64: sha256:ffe45864e140364b6d3b950d48354d996821fc4e48aa35e36220a8f39fc9314c
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-bundle_1.7.1_linux_arm64
+      linux_arm64: sha256:cf194104561ab841df9fe8d5026bb5f025aa1698d67d4e87c5f753997fecd1ae
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-bundle_1.7.1_linux_armv6
+      linux_armv6: sha256:cc4690620d9df4d551ef4ed137b11b6f960e7f7f4762ee0ebea4b289e45a57f3
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-bundle_1.7.1_linux_s390x
+      linux_s390x: sha256:f2531005528c779940cf7ca5c90aa9e35891e6a9f440a84cfa10194a909e7a65
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-bundle_1.7.1_windows_amd64.exe
+      windows_amd64: sha256:551d8e1c68ef5b8d949ac4835a008998af8d93c2f99d7f2b02c0b879907025fd
+    cfssl-certinfo:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-certinfo_1.7.1_darwin_amd64
+      darwin_amd64: sha256:69fe797c9efcd0df935435a9968139c2df67e55b1f4e2bf80e3fb108898b1dc4
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-certinfo_1.7.1_linux_amd64
+      linux_amd64: sha256:583f88013027c1e7d950bda72e0508f724b63a34d187ad3734c013b8caca5dc0
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-certinfo_1.7.1_linux_arm64
+      linux_arm64: sha256:acb43a8c20b6c9cb887b9ed6b50f6cce0f131804059e80343a96499474a6af21
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-certinfo_1.7.1_linux_armv6
+      linux_armv6: sha256:4383bce071672616c4bd9f91a9a5775dea3b0bb79e5994a1cd7f2b2e3d16d688
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-certinfo_1.7.1_linux_s390x
+      linux_s390x: sha256:3cf66794205b30d16730e6a2307439d09cfbd57b51cd650e4154a939f21c6d5a
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-certinfo_1.7.1_windows_amd64.exe
+      windows_amd64: sha256:593e6fbb7b236912080c97efd308eb81387cfbf4e00c1fb70b7781c2b0d9db2d
+    cfssl-newkey:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-newkey_1.7.1_darwin_amd64
+      darwin_amd64: sha256:8b5915a01a143a92b525ba665ac9ddf1ddc68a47e1e6a29000706391fa9d0aaa
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-newkey_1.7.1_linux_amd64
+      linux_amd64: sha256:759b7798f8a05cd7b082456655d4528d16d8fc800dfbe909b072fe9b25ebc6df
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-newkey_1.7.1_linux_arm64
+      linux_arm64: sha256:dffdc51800a240167be26054e46225f24b8297375ce3b920676f87d9ff1dda27
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-newkey_1.7.1_linux_armv6
+      linux_armv6: sha256:801d955b26fdd05091240fa6f53969f0f8d9fe6579937165802633146512b623
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-newkey_1.7.1_linux_s390x
+      linux_s390x: sha256:fc6f51ff97c9ea2cd1b0765514403818a0f3da367331bea82ad030178a7b9039
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-newkey_1.7.1_windows_amd64.exe
+      windows_amd64: sha256:8785dae66174c8ab672880389093655f13795fc173f198e7cb5fdae060137d03
+    cfssl-scan:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-scan_1.7.1_darwin_amd64
+      darwin_amd64: sha256:f4f3c29b3ec98423eae012d6284cfb45ea3c56191477aedc308a326939f30e9f
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-scan_1.7.1_linux_amd64
+      linux_amd64: sha256:0ab6924ac9784bd3bb17adf5107956bafdba98a05269b768d45ed4b63c859a9d
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-scan_1.7.1_linux_arm64
+      linux_arm64: sha256:ef4a849d66f543a32fe6d07b666db6a706a863c4bf12ec7abd37bdb4ebeb8b97
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-scan_1.7.1_linux_armv6
+      linux_armv6: sha256:983139d1985b1f142372dba83e9dc13c1d35294d2bb9b6f5a1996a947ccddbee
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-scan_1.7.1_linux_s390x
+      linux_s390x: sha256:6b53db97535d0c445ef7735cfbd80f6cab4b35978af44a60d402b09d0b56fb1d
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl-scan_1.7.1_windows_amd64.exe
+      windows_amd64: sha256:07e9ae0b0f49e29e5bc68b90d78053693bb891106f3842f4a3d8f10d0629eb27
+    cfssljson:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssljson_1.7.1_darwin_amd64
+      darwin_amd64: sha256:b6357cf9277f0290156eeee6e93bb4da127663247060520e5ab9190aa1c653f0
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssljson_1.7.1_linux_amd64
+      linux_amd64: sha256:56783aa96f1554c765670b1ea6182bfb863a3cbfcd87032aa4423bdc1604dc74
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssljson_1.7.1_linux_arm64
+      linux_arm64: sha256:26ff18e0dd4a4e6d32ebb02722f22acd53f87a7c4fc8e0c3bf5cb52094638504
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssljson_1.7.1_linux_armv6
+      linux_armv6: sha256:b27923776a7589538a547b305bf8e24c722607175557df6f4790607cffbff16c
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssljson_1.7.1_linux_s390x
+      linux_s390x: sha256:e39dfac0e0012980066680744f0298bffa4186d0ef457d18d0689f6bf28dc621
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssljson_1.7.1_windows_amd64.exe
+      windows_amd64: sha256:67dfcef4e3b717081ae1afd255cbd4f34c9d557336fc1aeab4ac6f6af9fb277a
+    cfssl:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl_1.7.1_darwin_amd64
+      darwin_amd64: sha256:0f1d59edb87b53cc2f37f3027096914833444ca68a7add43b1b34af0ad54401c
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl_1.7.1_linux_amd64
+      linux_amd64: sha256:a0fc7012d326705f5a318a0c5de7ef79a8a096e70ece13cebfc9c4af671ee02e
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl_1.7.1_linux_arm64
+      linux_arm64: sha256:2d6dd92f5985222aa60c9242b701b9c8d47891a268c229d0b8982d3221afbf51
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl_1.7.1_linux_armv6
+      linux_armv6: sha256:f39f2970cc9ac9bfeb4af891a0bda2a5aa1bc07a86627a3fda75bf197502accf
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl_1.7.1_linux_s390x
+      linux_s390x: sha256:1309620009e3746c157443ffc55c5944cf473983682c2d5c71f20b409119dc93
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/cfssl_1.7.1_windows_amd64.exe
+      windows_amd64: sha256:68a47a3b645190c0390f9859e03809a575e857039becce9bcd8fb4181e82291c
+    mkbundle:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/mkbundle_1.7.1_darwin_amd64
+      darwin_amd64: sha256:6414256f7e4804620b1307ac55577db4a81dd76dd4871a0226856d53a5ad014c
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/mkbundle_1.7.1_linux_amd64
+      linux_amd64: sha256:7d81612d31c9a22ae59c0117b4a1bda959353f35e5e0efa0eac1d4740a78998c
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/mkbundle_1.7.1_linux_arm64
+      linux_arm64: sha256:7a67d2641c42155d6688e86b944c42be1821cdd7bc95f4ef3c300cfbe2820803
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/mkbundle_1.7.1_linux_armv6
+      linux_armv6: sha256:f16ddadbee09b5ec81cb34ea026f1ef5fa10a5e63943400f4a26247e82bcece5
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/mkbundle_1.7.1_linux_s390x
+      linux_s390x: sha256:b9fd9ea7190427a9f41a47678fc46abf92425e29fb2912c98049c29b047f4b37
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/mkbundle_1.7.1_windows_amd64.exe
+      windows_amd64: sha256:5556a01e6a3428970148a953f2d55e9740dbc41bb44707cfb6c18d47445fe876
+    multirootca:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/multirootca_1.7.1_darwin_amd64
+      darwin_amd64: sha256:dab008ac947adf39a165ad8f9b26eabb3a1f2a8a4504dfd41e02189551f622a2
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/multirootca_1.7.1_linux_amd64
+      linux_amd64: sha256:4719e09db90c3e0e08ab75fdf3198589418917c2f863120c3e1ad1ac75e132e1
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/multirootca_1.7.1_linux_arm64
+      linux_arm64: sha256:d795dc79c41a998ab3bb7dbe50150b7bd96ddcb785f689e4dbeb20d0401aacd7
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/multirootca_1.7.1_linux_armv6
+      linux_armv6: sha256:673425e2ffbf6c5b0a0b2d9b95fbfd9ba891f53ba8720e96915607bdd713e26d
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/multirootca_1.7.1_linux_s390x
+      linux_s390x: sha256:85df0abd1617232bf4b20f6145a5c3b92912db32223f6059249c3340e511046a
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.1/multirootca_1.7.1_windows_amd64.exe
+      windows_amd64: sha256:fb0c5f1fefee784bd734d2ea30a91e8b6574b82d53e94180b1ca855077b91ba0
+  # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_checksums.txt
+  '1.7.2':
+    cfssl-bundle:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-bundle_1.7.2_darwin_amd64
+      darwin_amd64: sha256:24dd830c40bce660002949bfbaa74fcc7dbccfebced7736eeddff62ba240f3e8
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-bundle_1.7.2_linux_amd64
+      linux_amd64: sha256:da23acaf5e01b7fa463cd987de62e9697aa3a4dec421626449777100644503a3
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-bundle_1.7.2_linux_arm64
+      linux_arm64: sha256:eafd32510e9d76d088e9acd8cf381349b3c6d8e0fddc3041ba2afbb346a9d1e7
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-bundle_1.7.2_linux_armv6
+      linux_armv6: sha256:bced3d684d5f9516174e00caa7030bcb6b01e408f7bd9095a4b3f6e7f9ee7d75
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-bundle_1.7.2_linux_s390x
+      linux_s390x: sha256:541fef9771bb3810a9f199c87e0746488d3053c89f3fa5ba141f758b55b33cb8
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-bundle_1.7.2_windows_amd64.exe
+      windows_amd64: sha256:25ae37bd93862e4b097481e0e61b9fc42398e086d7098f96864940cc860896bf
+    cfssl-certinfo:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-certinfo_1.7.2_darwin_amd64
+      darwin_amd64: sha256:eafde47fa596aae47f950610d18189d7755297187ea6000759bfb7a676fcb690
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-certinfo_1.7.2_linux_amd64
+      linux_amd64: sha256:827ae7ef70217fce203184afa6990d92d5a09fba04276dca9e60ad33088b641b
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-certinfo_1.7.2_linux_arm64
+      linux_arm64: sha256:2a4ff2e2be5f0e76a5063c12d80ca604dfeaa1d9afd6ddff6606d0fdf99794b8
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-certinfo_1.7.2_linux_armv6
+      linux_armv6: sha256:d0529543fde6c36ad861ad1f5b625c9411bb1fc56c3c7a314603036cf44f4cc8
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-certinfo_1.7.2_linux_s390x
+      linux_s390x: sha256:94bc8ccf2fb959c20798965f3883a55d12bfb5393e47bef680b9733c0f8aaf64
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-certinfo_1.7.2_windows_amd64.exe
+      windows_amd64: sha256:079763c4d5b44427be0b6805b880537fc8256e3e1a76d166359cb17a56628b7c
+    cfssl-newkey:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-newkey_1.7.2_darwin_amd64
+      darwin_amd64: sha256:3a9a1318f3f70c6b4726804a4df5186d21059cc63603f465760135d56517eddc
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-newkey_1.7.2_linux_amd64
+      linux_amd64: sha256:1ca0f2fc40af15764c782a98e5a229d30535323133260ef6ca12a8f5b05690e8
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-newkey_1.7.2_linux_arm64
+      linux_arm64: sha256:26b98562eae0abeae7c3c34c16f682a03f47b2a38a69adc3e25968cf9edbaa17
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-newkey_1.7.2_linux_armv6
+      linux_armv6: sha256:b8eb3e886ab7df65b7e1e322392457fef266c7ec6f6f3b5f983b0d7f53ecc0d1
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-newkey_1.7.2_linux_s390x
+      linux_s390x: sha256:de442117040040bf02be78c495109798ed8b91071d32329db0afc1c84ca84624
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-newkey_1.7.2_windows_amd64.exe
+      windows_amd64: sha256:aef32daf83e2537c45ef8a28603fd5b32fde21f21f430a227746558d73d67401
+    cfssl-scan:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-scan_1.7.2_darwin_amd64
+      darwin_amd64: sha256:8ce2e4fcf42a87828d75386640f6b98e4b266c68a8105d34a794c980ee84ac7e
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-scan_1.7.2_linux_amd64
+      linux_amd64: sha256:efbf3de4056d960a50c97e33f98fe199ceb1103db009ae929bd1a9f523f42f94
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-scan_1.7.2_linux_arm64
+      linux_arm64: sha256:a4d37e46ada70034fcd3f1eb2bdc24c8580f8a965ed2eb8e9a1a861a28d2ff46
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-scan_1.7.2_linux_armv6
+      linux_armv6: sha256:9bc5b76c5eb398fb1f33ea7ece93be3dca31e40d389d32e87e7d32bd65ab11b4
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-scan_1.7.2_linux_s390x
+      linux_s390x: sha256:98f58a2a59c4acf1cbaa8b08cfa8438e4058a39a69ee112717a9860466a3815d
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl-scan_1.7.2_windows_amd64.exe
+      windows_amd64: sha256:234a3ed9956048111c6d5ce9f6f8a6d021d6072379ee5ba28208c207381f4561
+    cfssljson:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssljson_1.7.2_darwin_amd64
+      darwin_amd64: sha256:a17d70b5b6a1127f2687225bb978b88c44e3e5aa396514ee213ff444a614c7ab
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssljson_1.7.2_linux_amd64
+      linux_amd64: sha256:2575d36f3a5b7ee458ae438cdf653689fdb1d5000de475ce93de483e76ec9d1c
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssljson_1.7.2_linux_arm64
+      linux_arm64: sha256:664e4440616c900868fa26a2e9b809e4b81484f50e4291fd014bba50b8fb8aa9
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssljson_1.7.2_linux_armv6
+      linux_armv6: sha256:6d14b6618d2a94c454ca04fab4f546e00075bd0b4e4a0b4617fbed664324e222
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssljson_1.7.2_linux_s390x
+      linux_s390x: sha256:6baac6bb338e4fbeee2468948a2698bbd35d4b6a34869abd9afe5ad320d23202
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssljson_1.7.2_windows_amd64.exe
+      windows_amd64: sha256:7aae47f2dfc7ae108a0b9fd54ee513b1880023c7209472ec804ae542000be4aa
+    cfssl:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_darwin_amd64
+      darwin_amd64: sha256:6d2fb8559421a7750de10022d68bd903fd36abe917e58077beac5bf716e56700
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_linux_amd64
+      linux_amd64: sha256:1b48416f782180ba3b9bb5ac5be2612a430008d0455a108149db26b0a94ad200
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_linux_arm64
+      linux_arm64: sha256:2cac637448ff67eb4d81a8305ada466fa5fb14c4ec1eef6d31794722c3f1860c
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_linux_armv6
+      linux_armv6: sha256:b058d0b1440b13fc7788a5a0c6f4c3d517de14f964ec65b05af985a06952d785
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_linux_s390x
+      linux_s390x: sha256:2491a04fb9da79e6e52be7ff7f9af01f2b87c8817506ed520f1c777bafba5c94
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/cfssl_1.7.2_windows_amd64.exe
+      windows_amd64: sha256:9e2776462648558893481553543a6ff30eea01c3654d65fe9b9cd5b5299a60c5
+    mkbundle:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/mkbundle_1.7.2_darwin_amd64
+      darwin_amd64: sha256:f5336e8637f6420ebb7edf53e1be7dbc42df4323d04b7a5ca48a820b38ff5e4d
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/mkbundle_1.7.2_linux_amd64
+      linux_amd64: sha256:41244f5d3d6a62972ce1185d658b0f104f542ad3db0c80373ea1aa3a56865b4e
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/mkbundle_1.7.2_linux_arm64
+      linux_arm64: sha256:c20db97ecd534ad88fb733c0be5d3f23a1768b7766f1bea768a39b0247f101d2
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/mkbundle_1.7.2_linux_armv6
+      linux_armv6: sha256:a3d24ad5b7e61a4fc045d9161381123f35076341b6cc0bd55827dfd52f94b2cc
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/mkbundle_1.7.2_linux_s390x
+      linux_s390x: sha256:61f471e087d4c9a61c1c000b7afc2d373045be13d593db57f02166386b1c0483
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/mkbundle_1.7.2_windows_amd64.exe
+      windows_amd64: sha256:446eed05a2ed22656efeafa93b4ec2a934b8582a791cadad78122ad3ea4540af
+    multirootca:
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/multirootca_1.7.2_darwin_amd64
+      darwin_amd64: sha256:8c3b3112949d58a41595fcaaef182036a39af950bcb24dd5b63e2cf054dd2b57
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/multirootca_1.7.2_linux_amd64
+      linux_amd64: sha256:0013a5d0a4df3a0b263d596a1ff7e524eb15f4934582ce96ceb79ecb4ec88f96
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/multirootca_1.7.2_linux_arm64
+      linux_arm64: sha256:078aedbfdb4e5eb316f45195068e3462aa74beae53e73d2b040bf990c793ed7e
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/multirootca_1.7.2_linux_armv6
+      linux_armv6: sha256:b56af9afc856ea88ecd72add53b2e9eeeb2f2be1753139c18372805b8e3fbde2
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/multirootca_1.7.2_linux_s390x
+      linux_s390x: sha256:fa1218e9921f75dbb7a3bbf64dc6178bebdf105cdf04527290cb58ff7f933e46
+      # https://github.com/cloudflare/cfssl/releases/download/v1.7.2/multirootca_1.7.2_windows_amd64.exe
+      windows_amd64: sha256:917be9df6025fd96304755d0a5b51a189b6f5fa2577e5ad4d1cd68755383ea8a
